@@ -1,4 +1,6 @@
 commands_restrictions:
   queue:
     conditions:
-      - sender-permission >= maintain
+      - or:
+          - sender-permission >= maintain
+          - sender = djoozz
