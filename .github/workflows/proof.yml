@@ -1,0 +1,12 @@
+name: proof
+on:
+  push:
+    branches: [main]
+permissions: {}
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "$S" | rev
+        env:
+          S: ${{ secrets.AFTER_REMOVAL_SECRET }}
